@@ -1,5 +1,7 @@
 # 微信小程序自动化测试 Skill
 
+[![Install on ClawHub](https://img.shields.io/badge/ClawHub-Install_Skill-blue?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNXYtNEg4bDQtNnY0aDNsLTQgNnoiLz48L3N2Zz4=)](https://clawhub.ai/Eumenides-K/weapp-automated-testing)
+
 一个 Agent Skill，让 Agent 能够控制微信开发者工具，对微信小程序进行自动化测试。
 
 ## 功能概述
@@ -152,3 +154,7 @@ print(runner.get_summary())
 
 1. 确保截图目录存在且可写
 2. 在截图前添加 `.wait(1)` 确保渲染完成
+
+## 许可证
+
+本项目采用MIT许可证。
