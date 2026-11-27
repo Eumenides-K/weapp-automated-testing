@@ -1,6 +1,11 @@
 ---
-name: weapp-automatd-testing
+name: weapp-automated-testing
+version: "1.0.0"
+display_name: "微信小程序自动化测试"
+display_name_en: "WeChat Mini Program Automation Testing"
 description: WeChat Mini Program automation testing toolkit. Supports launching DevTools, page navigation, element interaction, screenshots, console log reading, and more. Use when the user needs to automate mini program testing, control WeChat DevTools, read console logs, or perform UI screenshot comparison.
+description_zh: "微信小程序自动化测试工具集，支持启动微信开发者工具、页面导航、元素交互、截图与控制台日志读取等能力。可将全部测试步骤合并为单个 Python 脚本一次性批量执行，适用于小程序自动化测试、控制微信开发者工具、读取控制台日志、UI 截图比对等回归测试场景。"
+description_en: "WeChat Mini Program automation testing toolkit. Supports launching WeChat DevTools, page navigation, element interaction, screenshots, and console log reading. Batch all test steps into a single Python script and execute them in one run. Use it to automate mini program testing, control WeChat DevTools, read console logs, or perform UI screenshot comparison and regression testing."
 ---
 
 # WeChat Mini Program Automation Testing
